@@ -156,7 +156,7 @@
       </form>
 
       <ul class="perks">
-        <li id="perkTienda" hidden>✓ Salones de Cuba con plan de pago: 5 % extra en las tiendas LR Pro Line</li>
+        <li id="perkTienda" hidden>✓ Salones de Cuba: al configurar tu app recibes un 5 % extra en las tiendas LR Pro Line</li>
         <li>✓ 15 días de prueba, sin pagar nada</li>
         <li>✓ Sin tarjeta de crédito</li>
         <li>✓ Soporte directo por WhatsApp</li>
@@ -182,7 +182,7 @@
     const boton = document.querySelector("#enviar");
 
     // Enlace de una distribuidora LR Pro Line (?tienda=<slug>). El origen "tienda:<slug>" dice qué
-    // distribuidora trajo el salón. El 5 % lo da tener la mensualidad al día.
+    // distribuidora trajo el salón, y con eso recibe el 5 % al configurar su app.
     const tiendaLR = new URLSearchParams(location.search).get("tienda") || "";
     const deTienda = /^[a-z0-9-]{1,60}$/.test(tiendaLR);
     document.querySelector("#perkTienda").hidden = !deTienda;
