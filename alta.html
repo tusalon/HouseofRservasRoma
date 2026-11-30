@@ -156,6 +156,7 @@
       </form>
 
       <ul class="perks">
+        <li id="perkTienda" hidden>✓ Salones de Cuba con plan de pago: 5 % extra en las tiendas LR Pro Line</li>
         <li>✓ 15 días de prueba, sin pagar nada</li>
         <li>✓ Sin tarjeta de crédito</li>
         <li>✓ Soporte directo por WhatsApp</li>
@@ -180,6 +181,12 @@
     const estado = document.querySelector("#estado");
     const boton = document.querySelector("#enviar");
 
+    // Enlace de una distribuidora LR Pro Line (?tienda=<slug>). El origen "tienda:<slug>" dice qué
+    // distribuidora trajo el salón. El 5 % lo da tener la mensualidad al día.
+    const tiendaLR = new URLSearchParams(location.search).get("tienda") || "";
+    const deTienda = /^[a-z0-9-]{1,60}$/.test(tiendaLR);
+    document.querySelector("#perkTienda").hidden = !deTienda;
+
     altaForm.addEventListener("submit", async (event) => {
       event.preventDefault();
 
@@ -188,7 +195,7 @@
         whatsapp: window.telefonoConPais(altaForm.pais.value, altaForm.whatsapp.value),
         email: altaForm.email.value.trim(),
         plataforma: altaForm.querySelector('input[name="plataforma"]:checked')?.value || "",
-        origen: "alta-corta"
+        origen: deTienda ? `tienda:${tiendaLR}` : "alta-corta"
       };
 
       if (!datos.salon || !datos.whatsapp || !datos.email || !datos.plataforma) {
@@ -214,7 +221,8 @@
           `Nombre del salón: ${datos.salon}`,
           `WhatsApp: ${datos.whatsapp}`,
           `Correo electrónico: ${datos.email}`,
-          `Sistema operativo: ${datos.plataforma === "ios" ? "iOS" : "Android"}`
+          `Sistema operativo: ${datos.plataforma === "ios" ? "iOS" : "Android"}`,
+          ...(deTienda ? [`Viene de la tienda LR Pro Line: ${tiendaLR}`] : [])
         ].join("\n");
 
         document.querySelector("#waLink").href =
