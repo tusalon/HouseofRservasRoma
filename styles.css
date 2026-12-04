@@ -445,6 +445,67 @@ p { text-wrap: pretty; }
 .install-button[hidden] { display: none; }
 .sticky-cta { display: none; }
 
+/* ── Técnicas de Global LR Pro Line (04/12/2026) ──
+   Las mismas que se aprobaron en lrproline.com el 1 dic: fondo mesh fijo, tarjetas claras de
+   cristal (sin desenfoque: en Global apenas se notaba y pesaba), botones suaves con relieve y
+   tarjetas parejas. De la alianza y de Lilly: una palabra del titular en serif cursiva y una
+   línea dorada bajo el h2. Todo en la paleta propia (rosa, dorado y marfil). */
+@font-face { font-family: "DM Serif Display"; src: url("assets/fonts/dmserif-display.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+:root {
+  --serif: "DM Serif Display", Georgia, serif;
+  --glass: linear-gradient(150deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.54));
+  --glass-edge: 1px solid rgba(255, 255, 255, 0.92);
+  --glass-shadow: 0 8px 22px rgba(50, 16, 36, 0.10), inset 0 1px 0 #fff;
+}
+html { background: var(--wash); }
+body { background: transparent; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(85% 55% at 0% 0%, #f9d9e7 0, transparent 100%),
+    radial-gradient(80% 50% at 100% 12%, #f3e4c4 0, transparent 100%),
+    radial-gradient(65% 34% at 55% 40%, #fdeef4 0, transparent 100%),
+    radial-gradient(85% 48% at 0% 66%, #f5e7cf 0, transparent 100%),
+    radial-gradient(85% 50% at 100% 80%, #f8d8e6 0, transparent 100%),
+    var(--wash);
+}
+.hero, .section.alt { background: transparent; }
+
+/* Cristal claro */
+.tile:not(.t-night):not(.t-link), .what-if li:not(:first-child), .calc, .price, .quotes figure,
+.rubros li, .faq-list details {
+  background: var(--glass); border: var(--glass-edge); box-shadow: var(--glass-shadow);
+}
+.price { border: 2px solid var(--gold); }
+.rubros { row-gap: 12px; }
+.rubros li { padding: 22px 24px; border-radius: 22px; }
+.rubros li:first-child, .rubros li:nth-child(2) { border-top: var(--glass-edge); }
+.faq-list { display: grid; gap: 10px; }
+.faq-list details, .faq-list details:first-child { padding-inline: 20px; border-radius: 18px; border: var(--glass-edge); }
+
+/* Botones suaves con relieve */
+.button.primary {
+  background: linear-gradient(145deg, var(--brand-cta), var(--brand-ink));
+  box-shadow: 4px 6px 14px rgba(163, 19, 90, 0.30), -3px -3px 9px rgba(255, 255, 255, 0.85), inset 1px 1px 2px rgba(255, 255, 255, 0.35), inset -2px -3px 5px rgba(0, 0, 0, 0.14);
+}
+.button.primary:hover {
+  background: linear-gradient(145deg, var(--brand-ink), #8a0f4c);
+  box-shadow: 6px 10px 20px rgba(163, 19, 90, 0.34), -3px -3px 9px rgba(255, 255, 255, 0.85), inset 1px 1px 2px rgba(255, 255, 255, 0.35), inset -2px -3px 5px rgba(0, 0, 0, 0.14);
+}
+.button.primary:active { box-shadow: inset 3px 4px 8px rgba(0, 0, 0, 0.25), inset -2px -2px 5px rgba(255, 255, 255, 0.2); }
+.signup .button.primary, .sticky-cta .button.primary { box-shadow: 4px 6px 14px rgba(163, 19, 90, 0.30), inset 1px 1px 2px rgba(255, 255, 255, 0.35), inset -2px -3px 5px rgba(0, 0, 0, 0.14); }
+.button.ghost { background: linear-gradient(145deg, #fff, var(--wash)); border-color: transparent; box-shadow: 6px 6px 14px rgba(50, 16, 36, 0.12), -6px -6px 14px rgba(255, 255, 255, 0.95); }
+.button.ghost:hover { color: var(--brand-ink); border-color: transparent; transform: translateY(-2px); }
+.button.ghost:active { transform: none; box-shadow: inset 4px 4px 10px rgba(50, 16, 36, 0.12), inset -4px -4px 10px #fff; }
+
+/* Una palabra en serif cursiva por titular, y línea dorada bajo el h2 */
+h1 em, h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.04em; letter-spacing: -0.01em; color: var(--brand-ink); }
+.ecosystem h2 em, .signup h2 em { color: var(--gold-soft); }
+.section-head h2::after, .problem-head h2::after, .calc-copy h2::after, .faq-head h2::after {
+  content: ""; display: block; width: 56px; height: 3px; margin-top: 18px; border-radius: 3px; background: var(--gold-grad);
+}
+.section-head.center h2::after { margin-inline: auto; }
+
 /* ── Adaptación ── */
 @media (max-width: 960px) {
   .feat-head { grid-template-columns: 1fr; justify-items: start; }

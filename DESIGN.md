@@ -300,6 +300,9 @@ La única imagen de la web: la mascota del ecosistema, la misma que sale en la a
 - **Calculadora:** tarjeta blanca de 32px con dos campos y el resultado en una placa ciruela (cifra en Bricolage, frase en `gold-soft`). Solo cuenta con los números de la visitante.
 - **Barra fija del móvil (≤760px):** botón primario + botón WhatsApp redondo; sale al dejar atrás el hero, se esconde en el formulario y mientras se ve oculta el WhatsApp flotante.
 
+### Técnicas de Global (04/12/2026)
+Las aprobadas en lrproline.com, en la paleta propia: fondo mesh fijo (`body::before`), tarjetas de cristal claro sin desenfoque (rubros, FAQ, testimonios, precio, calculadora, «¿qué pasa si…?»), botones con relieve (degradado 145° y sombras dentro y fuera), una palabra por titular en DM Serif Display cursiva (`<em>`, frambuesa sobre claro, dorado sobre ciruela) y línea dorada bajo el h2. Vista previa del enlace: `assets/og-rservasroma.jpg` (1200×630).
+
 ### Fuera del sistema: `alta.html`
 La página corta de alta no usa `styles.css`: lleva su propio `<style>` en línea y comparte con la landing solo `app.js`. Detectores que la comparen contra este documento señalarán su tipografía y tamaños; es esperado.
 
