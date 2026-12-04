@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RservasRoma — App de reservas para tu salón</title>
-  <meta name="description" content="Más de 350 negocios en las 15 provincias de Cuba tienen su app de reservas con RservasRoma: reservas online, anticipos, recordatorios y estadísticas. Incluye RomaFinanzas y RomaCrece. 15 días de prueba gratis.">
+  <title>RservasRoma — Tu agenda se llena sola, aunque estés durmiendo</title>
+  <meta name="description" content="Más de 400 salones tienen su app de reservas con RservasRoma y recibieron más de 6,000 citas en el último mes. Tu app con tu marca, lista en 24–72 h, con anticipos, lista de espera y recordatorios. 15 días gratis.">
   <link rel="canonical" href="https://tusalon.github.io/HouseofRservasRoma/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="RservasRoma">
   <meta property="og:title" content="RservasRoma — App de reservas para tu salón">
-  <meta property="og:description" content="Más de 350 negocios en las 15 provincias de Cuba tienen su app de reservas con RservasRoma: reservas online, anticipos, recordatorios y estadísticas. Incluye RomaFinanzas y RomaCrece. 15 días de prueba gratis.">
+  <meta property="og:description" content="Más de 400 salones tienen su app de reservas con RservasRoma y recibieron más de 6,000 citas en el último mes. Tu app con tu marca, lista en 24–72 h, con anticipos, lista de espera y recordatorios. 15 días gratis.">
   <meta property="og:url" content="https://tusalon.github.io/HouseofRservasRoma/">
   <meta property="og:image" content="https://tusalon.github.io/HouseofRservasRoma/icons/icon-512x512.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="RservasRoma — App de reservas para tu salón">
-  <meta name="twitter:description" content="Más de 350 negocios en las 15 provincias de Cuba tienen su app de reservas con RservasRoma: reservas online, anticipos, recordatorios y estadísticas. Incluye RomaFinanzas y RomaCrece. 15 días de prueba gratis.">
+  <meta name="twitter:description" content="Más de 400 salones tienen su app de reservas con RservasRoma y recibieron más de 6,000 citas en el último mes. Tu app con tu marca, lista en 24–72 h, con anticipos, lista de espera y recordatorios. 15 días gratis.">
   <meta name="twitter:image" content="https://tusalon.github.io/HouseofRservasRoma/icons/icon-512x512.png">
   <meta name="theme-color" content="#faf5f1">
   <meta name="mobile-web-app-capable" content="yes">
@@ -74,23 +74,25 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1>Tu salón merece una app propia.</h1>
-          <p class="lead">Más de 350 negocios — en las 15 provincias de Cuba — ya tienen su app de reservas: reciben citas 24/7, cobran anticipos y organizan su agenda sin perder el control de su WhatsApp.</p>
+          <h1>Tu agenda se llena sola, aunque estés durmiendo.</h1>
+          <p class="lead">Tu propia app de reservas, con tu logo y tus colores, lista en 24–72 h. Tus clientas eligen servicio, día y hora; tú dejas de confirmar cita por cita en WhatsApp.</p>
           <div class="hero-actions">
             <a class="button primary" href="#crear">Quiero mi app — 15 días gratis</a>
-            <a class="button ghost" href="#funciones">Ver qué incluye</a>
+            <a class="button ghost" href="#cuanto-pierdes">¿Cuánto pierdes hoy?</a>
           </div>
-          <!-- Cifras medidas el 13/10/2026 (Supabase):
-               361 negocios de reservas configurados (negocios.configurado = true y
-               es_tienda_externa = false) -> "+350".
-               86 negocios con reservas creadas en los ultimos 30 dias -> "+80".
-               "Activos" a secas ya no se usa: solo 86 de 361 recibieron reservas este
-               mes y por suscripcion hay 59 activas, 405 en prueba y 3 suspendidas.
+          <p class="hero-micro">Sin tarjeta y sin contrato. Te escribimos por WhatsApp.</p>
+          <!-- Cifras medidas el 04/12/2026 (Supabase zorhclhvykikaachfrmp, PostgREST con la clave anon):
+               414 negocios de reservas configurados (negocios.configurado = true y
+               es_tienda_externa = false) -> "+400".
+               6,117 reservas creadas en los ultimos 30 dias (reservas.created_at), de 101 negocios -> "+6,000".
+               1,163 de esas 6,117 (19 %) entraron entre las 20:00 y las 8:00 hora de Cuba (UTC-5) ->
+               "casi 1 de cada 5". Ojo: la tabla no dice si la creo la clienta o la duena, por eso
+               se dice "entro en la agenda", no "la clienta reservo".
                Para refrescarlas, contar de nuevo y redondear a la baja. -->
           <ul class="hero-points" aria-label="Indicadores clave">
-            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>+<span data-count="350">350</span> negocios</strong> con su app en las 15 provincias</span></li>
-            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Lista en 24–72 h</strong>, sin instalar nada</span></li>
-            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>+<span data-count="80">80</span> con reservas</strong> este mes</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>+<span data-count="400">400</span> salones</strong> con su app</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>+<span data-count="6000">6,000</span> citas</strong> en los últimos 30 días</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg><span><strong>Casi 1 de cada 5</strong> entró de 8 pm a 8 am</span></li>
           </ul>
         </div>
 
@@ -138,17 +140,17 @@
           </div>
 
           <div class="float float-reminder" aria-hidden="true">
-            <span class="float-icon"><svg class="i"><use href="#i-bell"/></svg></span>
+            <span class="float-icon"><svg class="i"><use href="#i-moon"/></svg></span>
             <div>
-              <strong>Mañana tienes cita</strong>
-              <small>Nails by Roma · 3:00 pm</small>
+              <strong>Nueva cita · 11:42 pm</strong>
+              <small>Camila · Semipermanente</small>
             </div>
           </div>
           <div class="float float-paid" aria-hidden="true">
             <span class="float-icon is-ok"><svg class="i"><use href="#i-check"/></svg></span>
             <div>
               <strong>Anticipo recibido</strong>
-              <small>Camila · Semipermanente</small>
+              <small>Daniela · Diseño de uñas</small>
             </div>
           </div>
           <p class="demo-note">Ejemplo ilustrativo con datos inventados. Toca para probarlo.</p>
@@ -158,13 +160,31 @@
 
     <!-- PROBLEMA -->
     <section class="section problem">
+      <!-- Formato «¿qué pasa si…?» y la silla vacía a las 10:00: el gancho de pérdida concreta
+           que mejor retuvo en los Reels (lista de espera v2, 29 % de omisiones, 10-11-2026).
+           Cada pregunta se responde con una función que hoy está en producción. -->
       <div class="wrap split">
-        <h2>Llevas la agenda en la cabeza, el WhatsApp lleno y tres clientas esperando respuesta al mismo tiempo.</h2>
-        <ul class="before-after">
-          <li><svg class="i is-no" aria-hidden="true"><use href="#i-x"/></svg>Confirmar cada cita a mano por WhatsApp</li>
-          <li><svg class="i is-no" aria-hidden="true"><use href="#i-x"/></svg>Clientas que olvidan el turno y no avisan</li>
-          <li><svg class="i is-no" aria-hidden="true"><use href="#i-x"/></svg>Huecos perdidos sin cobrar anticipo</li>
-          <li class="is-yes"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Con RservasRoma, se reservan solas</li>
+        <div class="problem-head">
+          <h2>Son las 10:00. La silla está vacía.</h2>
+          <p>Ella no vino, no avisó y no dejó anticipo. Ese turno ya no lo cobras, y mañana puede pasar otra vez.</p>
+        </div>
+        <ul class="what-if">
+          <li>
+            <h3>¿Qué pasa si una clienta no viene?</h3>
+            <p>Si activas el anticipo, la cita queda pendiente hasta que confirmes el pago. Si no llega, el turno se libera solo.</p>
+          </li>
+          <li>
+            <h3>¿Qué pasa si te escriben a las 11 de la noche?</h3>
+            <p>No tienes que contestar. Ella abre tu enlace, ve tus horas libres y reserva.</p>
+          </li>
+          <li>
+            <h3>¿Qué pasa si cancelan a última hora?</h3>
+            <p>La lista de espera le ofrece el hueco a la siguiente clienta que lo quería y se lo guarda 30 minutos.</p>
+          </li>
+          <li>
+            <h3>¿Y la clienta de siempre, la que nunca falla?</h3>
+            <p>Con 3 citas cumplidas seguidas pasa a «clienta verificada» y reserva sin anticipo. Tú decides con quién.</p>
+          </li>
         </ul>
       </div>
     </section>
@@ -196,7 +216,7 @@
 
           <article class="tile t-night">
             <h3>Reserva 24/7</h3>
-            <p>La clienta elige turno aunque estés atendiendo, descansando o durmiendo. Sin mensajes de ida y vuelta.</p>
+            <p>La clienta elige turno aunque estés atendiendo, descansando o durmiendo. En el último mes, casi 1 de cada 5 citas entró en la agenda entre las 8 pm y las 8 am.</p>
             <ul class="viz feed" aria-hidden="true">
               <li><span class="dot"><svg class="i"><use href="#i-moon"/></svg></span><div><strong>Camila reservó</strong><small>Semipermanente · 11:42 pm</small></div></li>
               <li><span class="dot"><svg class="i"><use href="#i-moon"/></svg></span><div><strong>Daniela reservó</strong><small>Diseño de uñas · 6:05 am</small></div></li>
@@ -328,8 +348,10 @@
               <dd>La clienta elige servicio, profesional, fecha y hora según la disponibilidad real del negocio — sin necesitar tu ayuda.</dd>
               <dt>Recordatorios automáticos</dt>
               <dd>La clienta recibe un aviso en su celular 24 horas y 1 hora antes de su cita, si tiene la app instalada y las notificaciones activadas. Tú además tienes mensajes listos para WhatsApp: turno de mañana, pago pendiente, ausencia y seguimiento.</dd>
-              <dt>Lista de espera</dt>
-              <dd>Si un turno ocupado se libera, la admin recibe aviso con la clienta interesada. Así no pierdes el hueco.</dd>
+              <dt>Lista de espera automática</dt>
+              <dd>Si el día está lleno, la clienta pide que le avisen. Cuando alguien cancela, la app le ofrece el hueco y se lo guarda 30 minutos; si no lo toma, pasa a la siguiente.</dd>
+              <dt>Cambiar la cita sin llamadas</dt>
+              <dd>La clienta reprograma desde «Mis citas» y te llega el aviso con la hora de antes y la de ahora.</dd>
             </dl>
           </div>
           <div class="feature-col">
@@ -340,7 +362,7 @@
               <dt>Profesionales y permisos</dt>
               <dd>Cada profesional entra con su cuenta y ve solo lo que el negocio le permite. Privacidad y control total.</dd>
               <dt>Anticipos y cobro real</dt>
-              <dd>Activa el anticipo por transferencia. La reserva queda pendiente y el turno se libera solo si no llega el pago.</dd>
+              <dd>Activa el anticipo por transferencia. La reserva queda pendiente y el turno se libera solo si no llega el pago. La clienta que cumple 3 citas seguidas pasa a verificada y reserva sin anticipo.</dd>
               <dt>Estadísticas reales</dt>
               <dd>Resumen semanal, mensual y anual de cobros, citas completadas, canceladas, ausencias y rendimiento por servicio.</dd>
               <dt>Clientas nuevas</dt>
@@ -354,8 +376,8 @@
               <dd>Logo, colores, imagen de fondo, nombre, mensajes y servicios personalizados. Tu clienta ve TU salón, no una app genérica.</dd>
               <dt>Tus propios mensajes</dt>
               <dd>Escribe tu mensaje de confirmación de cita y tu bienvenida para clientas nuevas, o deja los de siempre. Tú decides.</dd>
-              <dt>Fidelidad y cumpleaños</dt>
-              <dd>Premia a tus clientas recurrentes con un descuento cada cierto número de citas y ofrece una bonificación en su cumpleaños.</dd>
+              <dt>Tarjeta de sellos y cumpleaños</dt>
+              <dd>Tu clienta ve en la app cuántas citas le faltan para su descuento y, si activó las notificaciones, recibe el aviso «¡solo te falta 1!». En su cumpleaños, una bonificación.</dd>
               <dt>Android e iOS</dt>
               <dd>Funciona como web instalable en cualquier celular. También puede prepararse como APK descargable para Android.</dd>
             </dl>
@@ -426,6 +448,36 @@
       </div>
     </section>
 
+    <!-- CUÁNTO PIERDES -->
+    <!-- El dinero por clienta es el tema que más alcance dio en Instagram («Ese pomo…»,
+         2,481 vistas, 02-11-2026). Aquí la visitante pone SUS números: la web no afirma
+         ningún precio ni ninguna tasa de ausencias. Hace de ancla justo antes del precio. -->
+    <section class="section alt" id="cuanto-pierdes">
+      <div class="wrap calc-grid">
+        <div class="calc-copy">
+          <h2>¿Cuánto te cuesta una silla vacía?</h2>
+          <p>Pon el precio de tu servicio y cuántas clientas te fallan a la semana. La cuenta la haces tú.</p>
+          <img class="roma" src="assets/roma/calculadora.webp" alt="Roma, la pug de RservasRoma, con una calculadora" width="228" height="440" loading="lazy" decoding="async">
+        </div>
+        <form class="calc" id="calc" aria-describedby="calcResult">
+          <div class="field">
+            <label for="calcPrecio">Precio de tu servicio (CUP)</label>
+            <input id="calcPrecio" type="number" inputmode="numeric" min="0" step="50" value="1500">
+          </div>
+          <div class="field">
+            <label for="calcFaltas">Clientas que no vienen a la semana</label>
+            <input id="calcFaltas" type="number" inputmode="numeric" min="0" max="50" step="1" value="2">
+          </div>
+          <output class="calc-result" id="calcResult" for="calcPrecio calcFaltas" aria-live="polite">
+            <span>Al mes se te van</span>
+            <strong id="calcTotal">12,000 CUP</strong>
+            <span id="calcCompara">Con evitar 1 sola ausencia al mes, RservasRoma ya se pagó.</span>
+          </output>
+          <a class="button primary block" href="#crear">Dejar de perder turnos</a>
+        </form>
+      </div>
+    </section>
+
     <!-- PRECIO -->
     <section class="section" id="precios">
       <div class="wrap">
@@ -436,6 +488,7 @@
         <div class="price">
           <span class="badge">15 días gratis</span>
           <p class="price-amount"><strong>1,500 CUP</strong><span>/mes</span></p>
+          <p class="price-day">Son 50 CUP al día: menos de lo que pierdes con una sola clienta que no viene.</p>
           <p class="price-note">Precio para negocios en Cuba. ¿Estás en otro país? <a href="https://wa.me/15154650340?text=Hola%2C%20quiero%20saber%20el%20precio%20de%20RservasRoma%20en%20mi%20pa%C3%ADs" target="_blank" rel="noopener">Consulta tu precio por WhatsApp</a>.</p>
           <ul class="price-list">
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Acceso completo a RservasRoma: reservas online, panel administrativo, anticipos, recordatorios y estadísticas</li>
@@ -492,7 +545,7 @@
           </details>
           <details>
             <summary>¿Funciona en Cuba?</summary>
-            <p>Sí, y fue diseñado especialmente para negocios en Cuba. Funciona con WhatsApp, sin depender de pasarelas de pago internacionales, soporta CUP y USD. Hoy hay salones usándolo en las 15 provincias del país, y el primero fuera de Cuba ya trabaja desde España.</p>
+            <p>Sí, y fue diseñado especialmente para negocios en Cuba. Funciona con WhatsApp, sin depender de pasarelas de pago internacionales, soporta CUP y USD. Hoy hay salones usándolo de Artemisa a Guantánamo y en la Isla de la Juventud, y fuera de Cuba en España, Puerto Rico y Guyana.</p>
           </details>
           <details>
             <summary>¿Cuánto cuesta y qué incluye?</summary>
@@ -538,8 +591,9 @@
     <section class="signup" id="crear">
       <div class="wrap signup-grid">
         <div class="signup-copy">
+          <img class="roma roma-hola" src="assets/roma/saluda.webp" alt="Roma, la pug de RservasRoma, saludando" width="299" height="440" loading="lazy" decoding="async">
           <h2>Crea tu app de reservas gratis.</h2>
-          <p>Solo necesitamos estos datos para empezar. Te escribimos por WhatsApp y en 24–72 h tienes tu sistema listo.</p>
+          <p>Déjanos 4 datos. Te escribimos por WhatsApp en pocas horas y en 24–72 h tus clientas ya pueden reservar.</p>
           <ul class="signup-points">
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>15 días de prueba sin pagar nada</li>
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sin tarjeta de crédito</li>
@@ -609,7 +663,7 @@
     <div class="wrap footer-inner">
       <div class="footer-brand">
         <strong>RservasRoma</strong>
-        <p>La app de reservas para salones de belleza. Más de 350 negocios con su app en las 15 provincias de Cuba.</p>
+        <p>La app de reservas para salones de belleza. Más de 400 salones con su app, de Artemisa a Guantánamo.</p>
         <a class="button light small" href="#crear">Prueba 15 días gratis</a>
       </div>
       <div class="footer-col">
@@ -626,8 +680,12 @@
       </div>
       <div class="footer-col">
         <h3>Disponible en</h3>
-        <span>Cuba — las 15 provincias</span>
-        <span>España</span>
+        <!-- Medido 04/12/2026: los salones de reservas declaran 14 provincias y la Isla de la
+             Juventud (los 4 negocios de Pinar del Rio son tiendas externas, no salones).
+             Solo 189 de 414 declaran provincia: prueba presencia, no ausencia.
+             Fuera de Cuba: codigo_pais 34 (Jaen), 1 (Puerto Rico) y 592 (Guyana). -->
+        <span>Cuba, de Artemisa a Guantánamo</span>
+        <span>España · Puerto Rico · Guyana</span>
       </div>
     </div>
     <div class="wrap footer-bottom">
@@ -638,6 +696,12 @@
       <span>Hecho para estilistas que merecen más</span>
     </div>
   </footer>
+
+  <!-- Barra fija en el móvil: aparece al dejar atrás el hero y se esconde al llegar al formulario. -->
+  <div class="sticky-cta" id="stickyCta" hidden>
+    <a class="button primary" href="#crear">Probar 15 días gratis</a>
+    <a class="sticky-wa" href="https://wa.me/15154650340?text=Hola%2C%20quiero%20crear%20mi%20sistema%20de%20reservas%20con%20RservasRoma" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></a>
+  </div>
 
   <a class="floating-whatsapp" href="https://wa.me/15154650340?text=Hola%2C%20quiero%20crear%20mi%20sistema%20de%20reservas%20con%20RservasRoma" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
 

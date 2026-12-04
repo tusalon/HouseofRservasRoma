@@ -292,6 +292,14 @@ Patrón tomado de aliciasnailstudio.com, en el rosa propio. Todo bajo `prefers-r
 - **Detalles que llaman a pulsar:** brillo que cruza los botones primarios al pasar el cursor, anillo en el botón de WhatsApp, pulso del sello «15 días gratis», elevación de baldosas y citas, barra de lectura (solo donde hay `animation-timeline: scroll()`).
 Las transiciones de estado duran 0.2 a 0.35s y bajo `reduce` se reducen a 0.01ms. Curva única: `cubic-bezier(0.22, 1, 0.36, 1)`.
 
+### Roma, la pug (desde el 04/12/2026)
+La única imagen de la web: la mascota del ecosistema, la misma que sale en la app y en los Reels. Dos poses en `assets/roma/` (webp con transparencia, 23 y 31 KB, `loading="lazy"`): `calculadora` junto a «¿Cuánto te cuesta una silla vacía?» y `saluda` sobre el titular del alta. No va en el hero (el hero es la maqueta) ni se añaden más poses sin quitar otra.
+
+### Venta (04/12/2026)
+- **«¿Qué pasa si…?»:** la sección del problema es la silla vacía a las 10:00 y cuatro preguntas en tarjetas de 22px; la primera en ciruela. Cada respuesta es una función que existe hoy.
+- **Calculadora:** tarjeta blanca de 32px con dos campos y el resultado en una placa ciruela (cifra en Bricolage, frase en `gold-soft`). Solo cuenta con los números de la visitante.
+- **Barra fija del móvil (≤760px):** botón primario + botón WhatsApp redondo; sale al dejar atrás el hero, se esconde en el formulario y mientras se ve oculta el WhatsApp flotante.
+
 ### Fuera del sistema: `alta.html`
 La página corta de alta no usa `styles.css`: lleva su propio `<style>` en línea y comparte con la landing solo `app.js`. Detectores que la comparen contra este documento señalarán su tipografía y tamaños; es esperado.
 
@@ -306,7 +314,7 @@ La página corta de alta no usa `styles.css`: lleva su propio `<style>` en líne
 - **Do** dibujar los iconos como trazo único en el sprite SVG.
 
 ### Don't:
-- **Don't** usar capturas de pantalla ni rasters nuevos: la demostración es código.
+- **Don't** usar capturas de pantalla ni rasters nuevos: la demostración es código. La única excepción es Roma (ver arriba).
 - **Don't** poner texto blanco sobre `brand` ni sobre `whatsapp`.
 - **Don't** usar emoji ni fuentes de iconos.
 - **Don't** apilar rejillas de tarjetas iguales con icono como estructura de página; las baldosas varían en tamaño, color y contenido.

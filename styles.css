@@ -139,6 +139,7 @@ p { text-wrap: pretty; }
 .hero-points li { display: flex; align-items: center; gap: 10px; }
 .hero-points .i { color: var(--gold-ink); background: var(--gold-bg); border-radius: 50%; padding: 3px; width: 24px; height: 24px; }
 .hero-points strong { color: var(--ink); }
+.hero-micro { margin-top: 12px; font-size: 0.875rem; color: var(--muted); }
 
 .hero-visual { position: relative; isolation: isolate; display: grid; justify-items: center; padding-bottom: 8px; }
 .stage { position: absolute; z-index: -1; inset: 4% 2% 6%; background: radial-gradient(circle at 30% 25%, var(--brand-tint), var(--gold-bg) 85%); border-radius: 44% 56% 48% 52% / 38% 42% 58% 62%; }
@@ -249,13 +250,16 @@ p { text-wrap: pretty; }
 .section-head.center p { margin-inline: auto; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 
-/* Problema */
-.problem h2 { max-width: 20ch; }
-.before-after { display: grid; gap: 4px; }
-.before-after li { display: flex; align-items: center; gap: 14px; padding: 18px 4px; border-bottom: 1px solid var(--line); font-size: 1.125rem; font-weight: 500; color: var(--ink-soft); }
-.before-after .i { padding: 4px; width: 28px; height: 28px; border-radius: 50%; background: var(--miss-bg); color: var(--miss-ink); }
-.before-after .is-yes { border-bottom: 0; padding: 22px 20px; margin-top: 12px; background: var(--plum); color: var(--on-plum); border-radius: 22px; font-weight: 700; box-shadow: 0 18px 34px -16px rgba(50, 16, 36, 0.7); }
-.before-after .is-yes .i { background: var(--gold); color: var(--plum); }
+/* Problema: la silla vacia y las preguntas «¿qué pasa si…?» */
+.problem h2 { max-width: 14ch; }
+.problem-head p { margin-top: 20px; font-size: 1.1875rem; color: var(--ink-soft); max-width: 40ch; }
+.what-if { display: grid; gap: 12px; }
+.what-if li { padding: 20px 22px; border-radius: 22px; background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow-soft); }
+.what-if h3 { font-size: 1.125rem; margin-bottom: 6px; }
+.what-if p { color: var(--ink-soft); }
+.what-if li:first-child { background: var(--plum); border-color: var(--plum); box-shadow: 0 18px 34px -16px rgba(50, 16, 36, 0.7); }
+.what-if li:first-child h3 { color: #fff; }
+.what-if li:first-child p { color: var(--on-plum-muted); }
 
 /* Bento */
 .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
@@ -334,7 +338,20 @@ p { text-wrap: pretty; }
 .eco-list p { color: var(--on-plum-muted); max-width: 46ch; }
 .eco-list .text-link { color: var(--gold-soft); margin-top: 8px; }
 
+/* Cuánto pierdes */
+.calc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.calc-copy { position: relative; }
+.calc-copy h2 { max-width: 13ch; }
+.calc-copy p { margin-top: 16px; font-size: 1.125rem; color: var(--ink-soft); max-width: 40ch; }
+.roma { display: block; height: auto; }
+.calc-copy .roma { width: clamp(120px, 16vw, 170px); margin-top: 24px; }
+.calc { display: grid; gap: 18px; padding: clamp(24px, 4vw, 40px); border-radius: 32px; background: var(--paper); box-shadow: var(--shadow-lift); }
+.calc-result { display: grid; gap: 4px; padding: 20px 22px; border-radius: 22px; background: var(--plum); color: var(--on-plum-muted); }
+.calc-result strong { font-family: var(--display); font-size: clamp(2.25rem, 6vw, 3.25rem); line-height: 1.05; letter-spacing: -0.03em; color: #fff; font-variant-numeric: tabular-nums; }
+.calc-result span:last-child { color: var(--gold-soft); font-weight: 600; }
+
 /* Precio */
+.price-day { margin-top: 10px; font-weight: 700; color: var(--ink); }
 .price { max-width: 680px; margin-inline: auto; padding: clamp(28px, 5vw, 56px); border-radius: 36px; background: var(--paper); border: 2px solid var(--gold); box-shadow: var(--shadow-lift); text-align: center; }
 .badge { display: inline-block; padding: 6px 16px; border-radius: 999px; background: var(--gold-bg); color: var(--gold-ink); box-shadow: inset 0 0 0 1px var(--gold); font-weight: 700; font-size: 0.875rem; }
 .price-amount { margin-top: 20px; display: flex; align-items: baseline; justify-content: center; gap: 6px; }
@@ -372,6 +389,7 @@ p { text-wrap: pretty; }
 .signup { background: radial-gradient(60% 90% at 90% 0%, rgba(232, 51, 135, 0.30), transparent 62%), radial-gradient(50% 70% at 0% 100%, rgba(201, 168, 106, 0.14), transparent 60%), var(--plum); color: var(--on-plum); padding-block: clamp(64px, 9vw, 112px); }
 .signup-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 .signup h2 { max-width: 14ch; }
+.roma-hola { width: clamp(96px, 12vw, 130px); margin-bottom: 16px; }
 .signup h2 { color: #fff; }
 .signup-copy > p { margin-top: 20px; font-size: 1.1875rem; max-width: 44ch; }
 .signup-points { display: grid; gap: 12px; margin-top: 28px; font-weight: 600; }
@@ -425,12 +443,15 @@ p { text-wrap: pretty; }
 .floating-whatsapp:hover { transform: translateY(-3px); }
 .install-button { position: fixed; left: 18px; bottom: 18px; z-index: 40; min-height: 48px; padding: 12px 20px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; cursor: pointer; }
 .install-button[hidden] { display: none; }
+.sticky-cta { display: none; }
 
 /* ── Adaptación ── */
 @media (max-width: 960px) {
   .feat-head { grid-template-columns: 1fr; justify-items: start; }
   .feat-phone { justify-self: center; }
-  .hero-grid, .split, .signup-grid { grid-template-columns: 1fr; }
+  .hero-grid, .split, .signup-grid, .calc-grid { grid-template-columns: 1fr; }
+  .calc-copy .roma { position: absolute; right: 0; top: 0; width: 96px; margin: 0; }
+  .calc-copy h2, .calc-copy p { padding-right: 104px; }
   .hero-visual { margin-top: 12px; }
   .float { position: static; margin-top: 12px; width: min(100%, 318px); max-width: none; animation: none; }
   .float-reminder { margin-top: 20px; }
@@ -454,6 +475,12 @@ p { text-wrap: pretty; }
   .faq-list details p { padding-right: 0; }
   .hero-actions .button { flex: 1 1 100%; }
   .floating-whatsapp { padding: 12px 16px; }
+  /* Barra fija: el botón principal siempre a mano. Mientras se ve, sustituye al WhatsApp flotante. */
+  .sticky-cta:not([hidden]) { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--line); box-shadow: 0 -12px 28px -16px rgba(50, 16, 36, 0.35); }
+  .sticky-cta .button { flex: 1; min-height: 48px; }
+  .sticky-wa { flex: none; width: 52px; display: grid; place-items: center; border-radius: 999px; background: var(--wa); color: var(--ink); }
+  .sticky-wa .i { width: 22px; height: 22px; }
+  .sticky-cta:not([hidden]) ~ .floating-whatsapp { display: none; }
 }
 @media (max-width: 480px) {
   .footer-inner { grid-template-columns: 1fr; }

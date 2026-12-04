@@ -177,6 +177,15 @@ agrupar por `plan`, `es_tienda_externa` y `provincia`.
   comercial **pendiente de confirmar y de implementar** en VentasRoma26; la tarjeta de la web está
   marcada con un comentario CONFIRMAR.
 
+**Actualización del 4 de diciembre de 2026** (misma base, PostgREST con la clave `anon`, solo lectura y solo agregados):
+
+- 414 negocios de reservas configurados; la web dice "+400 salones".
+- 6,117 reservas creadas en los últimos 30 días (`reservas.created_at`), de 101 negocios; la web dice "+6,000 citas en los últimos 30 días".
+- 1,163 de esas 6,117 (19 %) entraron entre las 20:00 y las 8:00 hora de Cuba (UTC-5); la web dice "casi 1 de cada 5". La tabla no guarda si la creó la clienta o la dueña: se dice "entró en la agenda".
+- ❌ **"Las 15 provincias" era falso para salones de reservas:** declaran 14 provincias más la Isla de la Juventud; los 4 negocios de Pinar del Río son tiendas externas. Solo 189 de 414 declaran provincia. La web dice ahora "de Artemisa a Guantánamo".
+- `negocios.codigo_pais` ya existe: 411 en Cuba, 1 en España (Jaén), 1 en Puerto Rico y 1 en Guyana.
+- Los datos de clientas de `reservas` (nombre y WhatsApp) siguen legibles con la clave `anon`: es el pendiente del plan de seguridad, no de esta web.
+
 Lo que sigue sin probar y no se debe afirmar:
 
 - Sin benchmarks, sin premios, sin prensa, sin métricas de conversión ni de

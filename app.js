@@ -275,6 +275,49 @@ demoConfirm?.addEventListener("click", () => {
   if (demoDone) demoDone.textContent = "Te avisamos 24 h y 1 h antes de tu cita.";
 });
 
+/* ── CUÁNTO TE CUESTA UNA SILLA VACÍA ── */
+// Cuenta con los numeros que pone la visitante; la web no afirma precios ni ausencias.
+// Mes = 4 semanas (a la baja, para no inflar). 1,500 CUP es el precio mensual de Cuba.
+const PRECIO_MES = 1500;
+const cifra = (n) => n.toLocaleString("en-US");
+window.cuentaSillaVacia = function (precio, faltas) {
+  const p = Math.max(Number(precio) || 0, 0);
+  const f = Math.max(Number(faltas) || 0, 0);
+  return { total: p * f * 4, paraPagarla: p > 0 ? Math.ceil(PRECIO_MES / p) : 0 };
+};
+const calc = document.querySelector("#calc");
+if (calc) {
+  const precio = calc.querySelector("#calcPrecio");
+  const faltas = calc.querySelector("#calcFaltas");
+  const total = calc.querySelector("#calcTotal");
+  const compara = calc.querySelector("#calcCompara");
+  const pintar = () => {
+    const { total: t, paraPagarla: n } = window.cuentaSillaVacia(precio.value, faltas.value);
+    total.textContent = `${cifra(t)} CUP`;
+    compara.textContent = !n
+      ? "Pon el precio de tu servicio para ver la cuenta."
+      : `Con evitar ${n === 1 ? "1 sola ausencia" : `${n} ausencias`} al mes, RservasRoma ya se pagó.`;
+  };
+  calc.addEventListener("input", pintar);
+  calc.addEventListener("submit", (e) => e.preventDefault());
+  pintar();
+}
+
+/* ── BARRA FIJA DEL MÓVIL ── */
+// Visible cuando ya no se ve el hero ni el formulario. Sin IntersectionObserver no sale nunca.
+const sticky = document.querySelector("#stickyCta");
+const heroEl = document.querySelector(".hero");
+const crearEl = document.querySelector("#crear");
+if (sticky && heroEl && crearEl && "IntersectionObserver" in window) {
+  const visibles = new Set();
+  const vigia = new IntersectionObserver((cambios) => {
+    cambios.forEach((c) => (c.isIntersecting ? visibles.add(c.target) : visibles.delete(c.target)));
+    sticky.hidden = visibles.size > 0;
+  });
+  vigia.observe(heroEl);
+  vigia.observe(crearEl);
+}
+
 /* ── MOVIMIENTO ── */
 // Patron tomado de aliciasnailstudio.com: aparicion escalonada al entrar en pantalla,
 // contadores que suben y la maqueta de reserva que se juega sola una vez.
@@ -285,7 +328,7 @@ addEventListener("scroll", () => header?.classList.toggle("is-scrolled", scrollY
 if (document.documentElement.classList.contains("anim")) {
   document.querySelectorAll(".t-agenda .agenda li").forEach((li, k) => li.style.setProperty("--k", k));
 
-  const bloques = ".section-head, .before-after li, .tile, .rubros li, .quotes figure, .feat-phone, .feature-col, .eco-list li, .price, .steps li, .faq-list details, .signup-copy, .signup-card";
+  const bloques = ".section-head, .problem-head, .what-if li, .calc-copy, .calc, .tile, .rubros li, .quotes figure, .feat-phone, .feature-col, .eco-list li, .price, .steps li, .faq-list details, .signup-copy, .signup-card";
   const entrada = new IntersectionObserver((vistos) => {
     vistos.forEach((v) => {
       if (!v.isIntersecting) return;
@@ -304,7 +347,7 @@ if (document.documentElement.classList.contains("anim")) {
     const t0 = performance.now() + 300;
     const paso = (ahora) => {
       const p = Math.min(Math.max((ahora - t0) / 1400, 0), 1);
-      el.textContent = Math.round(fin * (1 - (1 - p) ** 3));
+      el.textContent = Math.round(fin * (1 - (1 - p) ** 3)).toLocaleString("en-US");
       if (p < 1) requestAnimationFrame(paso);
     };
     requestAnimationFrame(paso);
